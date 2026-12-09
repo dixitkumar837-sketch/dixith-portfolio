@@ -1,7 +1,7 @@
 # DIXITH — AI Search Lab
 
-**Route:** `/ai-search-lab`, `/ai-search-lab/[slug]`  
-**Homepage Anchor:** `/#search-lab`  
+**Route:** `/ai-search-lab`, `/ai-search-lab/[slug]`<br>
+**Homepage Anchor:** `/#search-lab`<br>
 **Data Sources:** `data/experiments.ts`, `data/research.ts`, `data/research-protocol-types.ts`, `lib/research/`
 
 ---

@@ -1,8 +1,8 @@
 # DIXITH — Ask DIXITH Architecture
 
-**Public Route:** `/ask-dixith` (`app/ask-dixith/page.tsx`)  
-**Server Action:** `askDixithAction` (`app/ask-dixith/actions.ts`)  
-**Client UI:** `components/ask-dixith/` (`AskDixithShell`, `AskDixithInput`, `AskDixithAnswerPanel`, `AskDixithSources`, `AskDixithRelated`, `AskDixithState`)  
+**Public Route:** `/ask-dixith` (`app/ask-dixith/page.tsx`)<br>
+**Server Action:** `askDixithAction` (`app/ask-dixith/actions.ts`)<br>
+**Client UI:** `components/ask-dixith/` (`AskDixithShell`, `AskDixithInput`, `AskDixithAnswerPanel`, `AskDixithSources`, `AskDixithRelated`, `AskDixithState`)<br>
 **Server Pipeline:** `lib/ask-dixith/` (`pipeline.ts`, `retrieval.ts`, `grounding.ts`, `claims.ts`, `providers/`)
 
 ---

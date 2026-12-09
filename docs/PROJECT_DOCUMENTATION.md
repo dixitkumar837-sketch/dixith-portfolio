@@ -1,9 +1,9 @@
 # DIXITH — Project Documentation
 
-**Project Name:** DIXITH (`dixith-platform` v`0.1.0`)  
-**Owner:** Dixith Kumar (`AI Search Strategist`)  
-**Tagline:** `Search Forward`  
-**Operating Philosophy:** `Research first. Build second. Measure always.`  
+**Project Name:** DIXITH (`dixith-platform` v`0.1.0`)<br>
+**Owner:** Dixith Kumar (`AI Search Strategist`)<br>
+**Tagline:** `Search Forward`<br>
+**Operating Philosophy:** `Research first. Build second. Measure always.`<br>
 **Design Direction:** Apple + Research Lab + Executive Briefing (Electric Blue `#2563EB` / `#3B82F6` primary accent on `#050816` deep slate-navy canvas)
 
 ---

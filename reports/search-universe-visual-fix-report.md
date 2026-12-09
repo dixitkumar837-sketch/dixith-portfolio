@@ -1,8 +1,8 @@
 # AI Search Universe Graph Visual Fix Report
 
-**Project:** DIXITH Personal Portfolio  
-**Target File:** `components/hero/AISearchUniverseGraph.tsx`  
-**Date:** 2026-12-02  
+**Project:** DIXITH Personal Portfolio<br>
+**Target File:** `components/hero/AISearchUniverseGraph.tsx`<br>
+**Date:** 2026-12-02<br>
 **Status:** Verified (Desktop `1440 × 900`, Mobile `390 × 844`, `npm run typecheck`)
 
 ---
