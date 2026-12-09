@@ -8,7 +8,7 @@ import { CheckCircle, ArrowRight } from "lucide-react";
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="py-[96px] md:py-[128px]">
+    <section id="about" className="scroll-mt-[84px] md:scroll-mt-[96px] py-[96px] md:py-[128px]">
       <Container>
         <SectionHeader
           eyebrow="BACKGROUND & PHILOSOPHY"
@@ -17,32 +17,58 @@ export const AboutSection: React.FC = () => {
         />
 
         <div className="mt-[48px] grid grid-cols-1 lg:grid-cols-12 gap-[48px] lg:gap-[32px] items-center">
-          {/* Left: Reusable Portrait Placeholder Container (5 cols) */}
+          {/* Left: Executive Profile & Direction Brief (5 cols — complements Hero portrait without duplicating it) */}
           <div className="lg:col-span-5">
-            <div className="relative aspect-[4/5] bg-brand-surface border border-brand-border rounded-lg p-[24px] flex flex-col justify-between overflow-hidden shadow-xl group">
-              <div className="flex items-center justify-between">
-                <Badge variant="outline" size="sm">Executive Portrait Slot</Badge>
+            <div className="bg-brand-surface border border-brand-border rounded-lg p-[24px] sm:p-[28px] flex flex-col justify-between gap-[24px] shadow-xl">
+              <div className="flex items-center justify-between pb-[16px] border-b border-brand-border-subtle">
+                <Badge variant="outline" size="sm">Executive Profile</Badge>
                 <span className="font-mono text-[11px] text-brand-text-muted tracking-widest">DK</span>
               </div>
 
-              {/* Portrait Silhouette Graphic / Placeholder */}
-              <div className="flex-1 flex flex-col items-center justify-center text-center p-[20px]">
-                <div className="w-[100px] h-[100px] rounded-full bg-brand-bg-secondary border border-brand-border flex items-center justify-center mb-[16px] text-brand-accent font-display text-[26px] font-bold shadow-inner">
-                  DK
+              <div className="space-y-[12px]">
+                <div>
+                  <p className="font-display text-[22px] font-bold text-brand-text-primary tracking-tight">
+                    {BRAND_CONFIG.fullName}
+                  </p>
+                  <p className="font-mono text-[12px] text-brand-accent-text mt-[4px] uppercase tracking-wider">
+                    {BRAND_CONFIG.title}
+                  </p>
                 </div>
-                <p className="font-display text-[18px] font-bold text-brand-text-primary">
-                  Dixith Kumar
+                <p className="text-[14px] sm:text-[15px] text-brand-text-secondary leading-relaxed font-sans">
+                  Focused on how enterprise web architecture, structured knowledge graphs, and empirical AI search testing converge to build durable information discovery.
                 </p>
-                <p className="font-mono text-[12px] text-brand-accent mt-[4px]">
-                  AI Search Strategist
-                </p>
-                <span className="font-mono text-[11px] text-brand-text-muted mt-[2px]">
-                  Search Forward
-                </span>
               </div>
 
-              <div className="pt-[16px] border-t border-brand-border-subtle font-mono text-[11px] text-brand-text-muted text-center">
-                IMAGE CONTAINER: Reserved for professional portrait
+              <dl className="space-y-[14px] pt-[16px] border-t border-brand-border-subtle">
+                <div>
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-brand-accent-text mb-[3px]">
+                    CORE BACKGROUND
+                  </dt>
+                  <dd className="text-[13px] text-brand-text-secondary font-sans leading-relaxed">
+                    Enterprise SEO, international search systems, healthcare and e-commerce discovery architecture.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-brand-accent-text mb-[3px]">
+                    RESEARCH INITIATIVE
+                  </dt>
+                  <dd className="text-[13px] text-brand-text-secondary font-sans leading-relaxed">
+                    AI Search Lab — structured multi-engine evaluation across generative and retrieval systems.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-brand-accent-text mb-[3px]">
+                    PROFESSIONAL DIRECTION
+                  </dt>
+                  <dd className="text-[13px] text-brand-text-secondary font-sans leading-relaxed">
+                    Translating retrieval research into reliable digital products, measurement systems, and search strategy.
+                  </dd>
+                </div>
+              </dl>
+
+              <div className="pt-[16px] border-t border-brand-border-subtle flex items-center justify-between font-mono text-[11px] text-brand-text-muted">
+                <span>DIXITH · PORTFOLIO</span>
+                <span>{BRAND_CONFIG.tagline.toUpperCase()}</span>
               </div>
             </div>
           </div>
@@ -60,7 +86,7 @@ export const AboutSection: React.FC = () => {
 
             {/* Philosophy Block */}
             <div className="bg-brand-surface/60 border border-brand-border p-[24px] rounded-lg">
-              <div className="font-mono text-[11px] uppercase tracking-widest text-brand-accent mb-[8px]">
+              <div className="font-mono text-[11px] uppercase tracking-widest text-brand-accent-text mb-[8px]">
                 OPERATING PHILOSOPHY
               </div>
               <p className="font-display text-[22px] font-bold text-brand-text-primary">
@@ -89,7 +115,7 @@ export const AboutSection: React.FC = () => {
             <div className="pt-[8px]">
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold text-brand-accent hover:text-brand-accent-hover transition-colors px-5 py-2.5 rounded-lg border border-brand-accent/30 hover:border-brand-accent bg-brand-surface hover:bg-brand-surface-raised focus-visible:outline-brand-accent"
+                className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold text-brand-accent-text hover:text-brand-accent-light transition-colors px-5 py-2.5 rounded-lg border border-brand-accent/30 hover:border-brand-accent bg-brand-surface hover:bg-brand-surface-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
               >
                 <span>Read Full Strategic Profile &amp; Philosophy</span>
                 <ArrowRight className="w-4 h-4" />

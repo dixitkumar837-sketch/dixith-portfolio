@@ -39,7 +39,7 @@ interface SearchPageProps {
 }
 
 export const metadata: Metadata = {
-  title: "Search | DIXITH",
+  title: "Search",
   description:
     "Deterministic enhanced keyword search and experimental hybrid retrieval across DIXITH research protocols, experiments, articles, implementation guides, and professional experience.",
   alternates: {
@@ -264,7 +264,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                 className={cn(
                   "px-3 py-1 rounded text-[11px] font-mono transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-brand-accent",
                   selectedMode === "keyword"
-                    ? "bg-brand-surface border border-brand-accent/60 text-brand-accent-text font-semibold shadow-xs"
+                    ? "bg-brand-surface border border-brand-accent/60 text-brand-accent-text font-semibold shadow-sm"
                     : "bg-brand-surface/40 border border-brand-border text-brand-text-muted hover:text-brand-text-secondary hover:border-brand-border/80"
                 )}
               >
@@ -277,7 +277,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                 className={cn(
                   "px-3 py-1 rounded text-[11px] font-mono transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-brand-accent inline-flex items-center gap-1.5",
                   selectedMode === "hybrid"
-                    ? "bg-brand-surface border border-brand-accent/60 text-brand-accent-text font-semibold shadow-xs"
+                    ? "bg-brand-surface border border-brand-accent/60 text-brand-accent-text font-semibold shadow-sm"
                     : "bg-brand-surface/40 border border-brand-border text-brand-text-muted hover:text-brand-text-secondary hover:border-brand-border/80"
                 )}
               >
@@ -386,7 +386,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                     {results.length}
                   </strong>{" "}
                   {results.length === 1 ? "result" : "results"} for{" "}
-                  <span className="text-brand-accent-text">"{query}"</span>
+                  <span className="text-brand-accent-text">&quot;{query}&quot;</span>
                   {selectedType !== "all" && (
                     <span className="text-brand-text-muted">
                       {" "}
@@ -486,7 +486,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                             Matched Context Excerpt:
                           </span>
                           <p className="italic font-sans text-[13px] text-brand-text-muted">
-                            "{result.matchedChunkExcerpt}"
+                            &quot;{result.matchedChunkExcerpt}&quot;
                           </p>
                         </div>
                       )}
@@ -527,7 +527,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
             <div className="p-[32px] sm:p-[40px] rounded-lg border border-brand-border bg-brand-surface/30 space-y-[24px]">
               <div>
                 <h2 className="font-display text-[22px] font-bold text-brand-text-primary mb-[8px]">
-                  No results found for "{query}"
+                  No results found for &quot;{query}&quot;
                 </h2>
                 <p className="text-[14px] text-brand-text-secondary font-sans leading-relaxed">
                   No published knowledge assets matched your query in the current

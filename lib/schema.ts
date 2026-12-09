@@ -11,6 +11,7 @@ export function generatePersonSchema() {
     name: SITE_CONFIG.author.name,
     alternateName: SITE_CONFIG.author.alternateName,
     url: SITE_CONFIG.author.url,
+    image: `${SITE_CONFIG.url}/images/dixith-kumar-portrait.jpg`,
     jobTitle: SITE_CONFIG.author.jobTitle,
     description: SITE_CONFIG.author.description,
     sameAs: SITE_CONFIG.author.sameAs,

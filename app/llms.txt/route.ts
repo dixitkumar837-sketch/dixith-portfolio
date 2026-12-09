@@ -31,15 +31,16 @@ Active benchmark testing under standardized query vectors:
 6. Microsoft Copilot
 
 ## Real Information Architecture & Section Anchors
-- Research Archive: ${SITE_CONFIG.url}#research
-- AI Search Lab (Active Experiments): ${SITE_CONFIG.url}#search-lab
-- Professional Experience: ${SITE_CONFIG.url}#experience
+- Search Universe Topology: ${SITE_CONFIG.url}/#search-universe
+- Research Archive: ${SITE_CONFIG.url}/research
+- AI Search Lab (Active Experiments): ${SITE_CONFIG.url}/ai-search-lab
 - Professional Experience Archive: ${SITE_CONFIG.url}/professional-experience
 - Articles & Strategic Analysis: ${SITE_CONFIG.url}/articles
 - Guides & Implementation Frameworks: ${SITE_CONFIG.url}/guides
-- About & Operating Principles: ${SITE_CONFIG.url}#about
+- About & Operating Principles: ${SITE_CONFIG.url}/about
+- Ask DIXITH (Grounded Knowledge Interface): ${SITE_CONFIG.url}/ask-dixith
 - Internal Search (Utility): ${SITE_CONFIG.url}/search
-- Authority Inquiries & Contact: ${SITE_CONFIG.url}#connect
+- Authority Inquiries & Contact: ${SITE_CONFIG.url}/#connect
 
 ## Core Principles
 - Evidence over opinions

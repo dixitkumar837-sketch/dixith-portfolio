@@ -100,14 +100,14 @@ export default function AISearchLabPage() {
         {/* Console Header */}
         <header className="pb-[48px] border-b border-brand-border/60">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-[16px] mb-[20px]">
-            <div className="inline-flex items-center gap-[8px] font-mono text-[11px] tracking-[0.2em] text-brand-accent uppercase font-medium">
+            <div className="inline-flex items-center gap-[8px] font-mono text-[11px] tracking-[0.2em] text-brand-accent-text uppercase font-medium">
               <FlaskConical className="w-4 h-4 text-brand-accent" />
               LIVE EXPERIMENTATION ENVIRONMENT
             </div>
             <div className="inline-flex items-center gap-[8px]">
-              <span className="w-[8px] h-[8px] rounded-full bg-brand-success animate-ping" />
+              <span className="w-[8px] h-[8px] rounded-full bg-brand-success animate-pulse" />
               <span className="font-mono text-[12px] text-brand-success font-semibold uppercase tracking-wider">
-                ● ACTIVE BENCHMARKS
+                ACTIVE BENCHMARKS
               </span>
             </div>
           </div>

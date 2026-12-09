@@ -57,11 +57,20 @@ export const metadata: Metadata = {
     title: SITE_CONFIG.defaultTitle,
     description: SITE_CONFIG.description,
     siteName: SITE_CONFIG.name,
+    images: [
+      {
+        url: "/images/dixith-kumar-portrait.jpg",
+        width: 768,
+        height: 1024,
+        alt: "Portrait of Dixith Kumar",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE_CONFIG.defaultTitle,
     description: SITE_CONFIG.description,
+    images: ["/images/dixith-kumar-portrait.jpg"],
   },
   robots: {
     index: true,

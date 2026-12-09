@@ -6,7 +6,10 @@ import { LATEST_INSIGHTS } from "@/data/articles";
 
 export const LatestInsightsSection: React.FC = () => {
   return (
-    <section id="insights" className="py-[96px] md:py-[128px] bg-brand-bg-secondary/40 border-y border-brand-border">
+    <section
+      id="insights"
+      className="scroll-mt-[84px] md:scroll-mt-[96px] py-[96px] md:py-[128px] bg-brand-bg-secondary/40 border-y border-brand-border"
+    >
       <Container>
         <SectionHeader
           eyebrow="PERSPECTIVES & DISPATCHES"

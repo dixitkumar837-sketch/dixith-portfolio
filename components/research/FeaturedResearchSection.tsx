@@ -8,7 +8,7 @@ import { ArrowRight, ArrowUpRight, BookOpen } from "lucide-react";
 
 export function FeaturedResearchSection() {
   return (
-    <section id="research" className="py-[96px] md:py-[128px]">
+    <section id="research" className="scroll-mt-[84px] md:scroll-mt-[96px] py-[96px] md:py-[128px]">
       <Container>
         <SectionHeader
           eyebrow="EDITORIAL ARCHIVE"
@@ -83,7 +83,7 @@ export function FeaturedResearchSection() {
         <div className="mt-[40px] text-center">
           <Link
             href="/research"
-            className="inline-flex items-center gap-[8px] font-mono text-[12px] uppercase tracking-widest text-brand-accent hover:text-brand-accent-hover font-semibold transition-colors focus-visible:outline-brand-accent"
+            className="inline-flex items-center gap-[8px] font-mono text-[12px] uppercase tracking-widest text-brand-accent-text hover:text-brand-accent-light font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent rounded-sm"
           >
             <span>Explore Full Research Archive &amp; Protocols</span>
             <ArrowRight className="w-4 h-4" />

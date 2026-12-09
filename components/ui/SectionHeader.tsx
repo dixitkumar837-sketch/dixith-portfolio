@@ -25,7 +25,7 @@ export const SectionHeader: React.FC<SectionHeaderProps> = ({
       )}
     >
       {eyebrow && (
-        <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-accent mb-[10px] font-medium">
+        <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-accent-text mb-[10px] font-medium">
           {eyebrow}
         </div>
       )}

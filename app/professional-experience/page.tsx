@@ -212,7 +212,7 @@ export default function ProfessionalExperienceArchivePage() {
                   <ul className="space-y-2 text-[13px] text-brand-text-secondary leading-relaxed">
                     {pe.technicalFocus.slice(0, 3).map((tech, idx) => (
                       <li key={idx} className="flex items-start gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-brand-border-highlight mt-2 shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-brand-text-muted mt-2 shrink-0" />
                         <span>{tech}</span>
                       </li>
                     ))}
@@ -227,7 +227,7 @@ export default function ProfessionalExperienceArchivePage() {
                   {pe.technologies.slice(0, 4).map((tech) => (
                     <span
                       key={tech}
-                      className="bg-brand-surface-raised px-2 py-0.5 rounded border border-brand-border-subtle text-brand-text-secondary text-[11px]"
+                      className="bg-brand-bg-secondary px-2 py-0.5 rounded border border-brand-border-subtle text-brand-text-secondary text-[11px]"
                     >
                       {tech}
                     </span>

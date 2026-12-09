@@ -8,7 +8,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 export function CaseStudiesSection() {
   return (
-    <section id="experience" className="py-[96px] md:py-[128px]">
+    <section id="experience" className="scroll-mt-[84px] md:scroll-mt-[96px] py-[96px] md:py-[128px]">
       <div id="case-studies" className="sr-only" aria-hidden="true" />
       <Container>
         <SectionHeader
@@ -54,7 +54,7 @@ export function CaseStudiesSection() {
                 {/* Structured Responsibility & Technical Focus */}
                 <div className="space-y-[16px] text-[13px] font-sans">
                   <div>
-                    <span className="font-mono text-[11px] uppercase tracking-wider text-brand-accent block mb-[6px]">
+                    <span className="font-mono text-[11px] uppercase tracking-wider text-brand-accent-text block mb-[6px]">
                       AREAS OF RESPONSIBILITY
                     </span>
                     <ul className="space-y-1.5 text-brand-text-secondary leading-relaxed">
@@ -68,13 +68,13 @@ export function CaseStudiesSection() {
                   </div>
 
                   <div>
-                    <span className="font-mono text-[11px] uppercase tracking-wider text-brand-accent block mb-[6px]">
+                    <span className="font-mono text-[11px] uppercase tracking-wider text-brand-accent-text block mb-[6px]">
                       TECHNICAL FOCUS
                     </span>
                     <ul className="space-y-1.5 text-brand-text-secondary leading-relaxed">
                       {pe.technicalFocus.slice(0, 2).map((tech, idx) => (
                         <li key={idx} className="flex items-start gap-2">
-                          <span className="w-1.5 h-1.5 rounded-full bg-brand-border-highlight mt-1.5 shrink-0" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-brand-text-muted mt-1.5 shrink-0" />
                           <span className="line-clamp-2">{tech}</span>
                         </li>
                       ))}
@@ -89,7 +89,7 @@ export function CaseStudiesSection() {
                 <Link
                   href={`/professional-experience/${pe.slug}`}
                   aria-label={`Review technical architecture for ${pe.title}`}
-                  className="inline-flex items-center gap-1 text-brand-accent hover:text-brand-accent-hover transition-colors focus-visible:outline-brand-accent"
+                  className="inline-flex items-center gap-1 text-brand-accent-text hover:text-brand-accent-light transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent rounded-sm"
                 >
                   <span>Review</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -103,7 +103,7 @@ export function CaseStudiesSection() {
         <div className="mt-[48px] text-center">
           <Link
             href="/professional-experience"
-            className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold text-brand-accent hover:text-brand-accent-hover transition-colors px-6 py-3 rounded-lg border border-brand-accent/30 hover:border-brand-accent bg-brand-surface hover:bg-brand-surface-raised focus-visible:outline-brand-accent"
+            className="inline-flex items-center gap-2 font-mono text-[13px] font-semibold text-brand-accent-text hover:text-brand-accent-light transition-colors px-6 py-3 rounded-lg border border-brand-accent/30 hover:border-brand-accent bg-brand-surface hover:bg-brand-surface-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
           >
             <span>Explore Professional Experience Archive</span>
             <ArrowRight className="w-4 h-4" />

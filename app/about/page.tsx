@@ -1,9 +1,11 @@
 import React from "react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Badge } from "@/components/ui/Badge";
 import { SITE_CONFIG } from "@/lib/site-config";
+import dixithPortrait from "@/public/images/dixith-kumar-portrait.jpg";
 import {
   generateBreadcrumbSchema,
   generateWebPageSchema,
@@ -11,7 +13,6 @@ import {
 import {
   ArrowRight,
   ChevronRight,
-  User,
   FlaskConical,
   BookOpen,
   Briefcase,
@@ -614,48 +615,46 @@ export default function AboutPage() {
 
           {/* Sidebar / Portrait & Connect (4 cols) */}
           <aside className="lg:col-span-4 space-y-[24px] sm:space-y-[32px]">
-            {/* 08 — PERSONAL PORTRAIT CONTAINER */}
+            {/* 08 — PERSONAL PORTRAIT */}
             <section
               id="portrait"
               aria-labelledby="heading-portrait"
               className="scroll-mt-[80px] md:scroll-mt-[100px]"
             >
-              <div className="bg-brand-surface border border-brand-border rounded-xl p-[20px] sm:p-[24px] flex flex-col justify-between overflow-hidden shadow-xl space-y-[16px] sm:space-y-[20px]">
-                <div className="flex items-center justify-between">
-                  <Badge variant="outline" size="sm">
-                    Executive Portrait Slot
-                  </Badge>
-                  <User className="w-4 h-4 text-brand-text-muted" />
+              <figure className="bg-brand-surface border border-brand-border rounded-xl p-[14px] sm:p-[18px] flex flex-col justify-between overflow-hidden shadow-xl space-y-[14px]">
+                <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-brand-bg-secondary">
+                  <Image
+                    src={dixithPortrait}
+                    alt="Portrait of Dixith Kumar"
+                    placeholder="blur"
+                    quality={90}
+                    sizes="(max-width: 1024px) 92vw, 360px"
+                    className="w-full h-full object-cover object-[50%_15%]"
+                  />
                 </div>
 
-                {/* Portrait Placeholder Frame */}
-                <div className="py-[28px] sm:py-[36px] px-[16px] sm:px-[20px] bg-brand-surface-raised/40 border border-dashed border-brand-border rounded-lg flex flex-col items-center justify-center text-center">
-                  <div className="w-[84px] h-[84px] sm:w-[100px] sm:h-[100px] rounded-full bg-brand-bg border border-brand-border flex items-center justify-center mb-[14px] sm:mb-[16px] text-brand-accent font-display text-[22px] sm:text-[26px] font-bold shadow-inner">
-                    DK
+                <figcaption className="pt-[2px] px-[4px] flex items-center justify-between gap-3">
+                  <div>
+                    <h3
+                      id="heading-portrait"
+                      className="font-display text-[17px] sm:text-[18px] font-bold text-brand-text-primary"
+                    >
+                      Dixith Kumar
+                    </h3>
+                    <p className="font-mono text-[11px] text-brand-accent-text mt-[2px]">
+                      AI Search Strategist
+                    </p>
                   </div>
-                  <h3
-                    id="heading-portrait"
-                    className="font-display text-[17px] sm:text-[18px] font-bold text-brand-text-primary"
-                  >
-                    Dixith Kumar
-                  </h3>
-                  <p className="font-mono text-[12px] text-brand-accent mt-[3px] sm:mt-[4px]">
-                    AI Search Strategist
-                  </p>
-                  <span className="font-mono text-[11px] text-brand-text-muted mt-[2px]">
+                  <span className="font-mono text-[10px] text-brand-text-muted tracking-widest uppercase">
                     Search Forward
                   </span>
-                </div>
-
-                <div className="pt-[12px] sm:pt-[14px] border-t border-brand-border-subtle font-mono text-[10px] text-brand-text-muted text-center leading-normal">
-                  IMAGE CONTAINER: Reserved for professional portrait asset
-                </div>
-              </div>
+                </figcaption>
+              </figure>
             </section>
 
             {/* Quick Operating Principles */}
             <div className="bg-brand-surface border border-brand-border rounded-xl p-[20px] sm:p-[24px] space-y-[16px]">
-              <h3 className="font-mono text-[11px] font-semibold tracking-wider text-brand-accent uppercase pb-3 border-b border-brand-border-subtle">
+              <h3 className="font-mono text-[11px] font-semibold tracking-wider text-brand-accent-text uppercase pb-3 border-b border-brand-border-subtle">
                 CORE PRINCIPLES
               </h3>
               <ul className="space-y-2.5 text-[13px] text-brand-text-secondary leading-relaxed font-sans">
@@ -676,7 +675,7 @@ export default function AboutPage() {
             >
               <h3
                 id="heading-connect"
-                className="font-mono text-[11px] font-semibold tracking-wider text-brand-accent uppercase pb-3 border-b border-brand-border-subtle"
+                className="font-mono text-[11px] font-semibold tracking-wider text-brand-accent-text uppercase pb-3 border-b border-brand-border-subtle"
               >
                 DIRECT CHANNELS &amp; INQUIRIES
               </h3>
@@ -691,7 +690,7 @@ export default function AboutPage() {
                   href={SITE_CONFIG.socials.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-between font-mono text-[12px] text-brand-text-primary hover:text-brand-accent min-h-[44px] py-2.5 px-3.5 rounded border border-brand-border hover:border-brand-accent/50 bg-brand-surface-raised transition-colors focus-visible:outline-brand-accent"
+                  className="w-full inline-flex items-center justify-between font-mono text-[12px] text-brand-text-primary hover:text-brand-accent-text min-h-[44px] py-2.5 px-3.5 rounded border border-brand-border hover:border-brand-accent/50 bg-brand-bg-secondary/60 hover:bg-brand-surface-hover transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
                 >
                   <span className="flex items-center gap-2">
                     <span>LinkedIn (Primary)</span>
@@ -703,7 +702,7 @@ export default function AboutPage() {
                   href={SITE_CONFIG.socials.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-between font-mono text-[12px] text-brand-text-primary hover:text-brand-accent min-h-[44px] py-2.5 px-3.5 rounded border border-brand-border hover:border-brand-accent/50 bg-brand-surface-raised transition-colors focus-visible:outline-brand-accent"
+                  className="w-full inline-flex items-center justify-between font-mono text-[12px] text-brand-text-primary hover:text-brand-accent-text min-h-[44px] py-2.5 px-3.5 rounded border border-brand-border hover:border-brand-accent/50 bg-brand-bg-secondary/60 hover:bg-brand-surface-hover transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
                 >
                   <span className="flex items-center gap-2">
                     <span>WhatsApp Direct</span>
@@ -715,7 +714,7 @@ export default function AboutPage() {
                   href={SITE_CONFIG.socials.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-between font-mono text-[12px] text-brand-text-muted hover:text-brand-text-primary min-h-[44px] py-2.5 px-3.5 rounded border border-transparent hover:border-brand-border-subtle transition-colors focus-visible:outline-brand-accent"
+                  className="w-full inline-flex items-center justify-between font-mono text-[12px] text-brand-text-muted hover:text-brand-text-primary min-h-[44px] py-2.5 px-3.5 rounded border border-transparent hover:border-brand-border-subtle transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
                 >
                   <span>GitHub Repository</span>
                   <ExternalLink className="w-3 h-3 text-brand-text-muted" />

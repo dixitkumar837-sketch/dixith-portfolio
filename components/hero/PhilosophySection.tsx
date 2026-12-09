@@ -49,7 +49,7 @@ export const PhilosophySection: React.FC = () => {
               >
                 {/* Stage Indicator & Directional Symbol */}
                 <div className="flex items-center justify-between mb-[20px]">
-                  <span className="font-mono text-[11px] font-semibold text-brand-accent tracking-widest">
+                  <span className="font-mono text-[11px] font-semibold text-brand-accent-text tracking-widest">
                     {item.num}
                   </span>
                   {idx < progression.length - 1 && (

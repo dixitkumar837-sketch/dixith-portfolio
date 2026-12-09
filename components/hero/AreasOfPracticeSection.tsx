@@ -61,7 +61,7 @@ export const AreasOfPracticeSection: React.FC = () => {
             >
               <div className="grid grid-cols-1 md:grid-cols-12 gap-[16px] md:gap-[32px] items-start">
                 {/* Number */}
-                <div className="md:col-span-1 font-mono text-[14px] text-brand-accent font-medium">
+                <div className="md:col-span-1 font-mono text-[14px] text-brand-accent-text font-medium">
                   {item.num}
                 </div>
 

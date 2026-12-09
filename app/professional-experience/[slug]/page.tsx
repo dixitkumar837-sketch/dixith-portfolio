@@ -50,7 +50,7 @@ export function generateMetadata({ params }: ExperiencePageProps): Metadata {
   const isPublished = pe.status === "PUBLISHED";
 
   return {
-    title: `${pe.title} — Professional Experience | DIXITH`,
+    title: `${pe.title} — Professional Experience`,
     description: pe.summary,
     alternates: {
       canonical: canonicalUrl,

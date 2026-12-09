@@ -6,13 +6,16 @@ import { Linkedin, MessageSquare, ArrowRight } from "lucide-react";
 
 export const ConnectSection: React.FC = () => {
   return (
-    <section id="connect" className="py-[96px] md:py-[128px] bg-brand-bg-secondary border-t border-brand-border">
+    <section
+      id="connect"
+      className="scroll-mt-[84px] md:scroll-mt-[96px] py-[96px] md:py-[128px] bg-brand-bg-secondary border-t border-brand-border"
+    >
       <Container>
         <div className="bg-gradient-to-b from-brand-surface to-brand-bg-secondary border border-brand-border rounded-lg p-[36px] sm:p-[64px] text-center max-w-4xl mx-auto space-y-[32px] shadow-2xl relative overflow-hidden">
           {/* Subtle Accent Glow */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[300px] h-[150px] bg-brand-accent/8 blur-[90px] pointer-events-none rounded-full" />
 
-          <div className="font-mono text-[12px] uppercase tracking-widest text-brand-accent">
+          <div className="font-mono text-[12px] uppercase tracking-widest text-brand-accent-text">
             EXECUTIVE & STRATEGIC INQUIRIES
           </div>
 

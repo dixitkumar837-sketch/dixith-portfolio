@@ -9,13 +9,16 @@ import { FlaskConical, ArrowRight, CheckCircle2 } from "lucide-react";
 
 export const AISearchLabSection: React.FC = () => {
   return (
-    <section id="search-lab" className="py-[96px] md:py-[128px] bg-brand-bg-secondary/70 border-y border-brand-border">
+    <section
+      id="search-lab"
+      className="scroll-mt-[84px] md:scroll-mt-[96px] py-[96px] md:py-[128px] bg-brand-bg-secondary/70 border-y border-brand-border"
+    >
       <Container>
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-[48px] gap-[16px]">
           <div>
             <div className="flex items-center gap-[10px] mb-[12px]">
               <FlaskConical className="w-5 h-5 text-brand-accent" />
-              <span className="font-mono text-[12px] uppercase tracking-widest text-brand-accent">
+              <span className="font-mono text-[12px] uppercase tracking-widest text-brand-accent-text">
                 LIVE EXPERIMENTATION PLATFORM
               </span>
             </div>
@@ -24,7 +27,7 @@ export const AISearchLabSection: React.FC = () => {
             </h2>
           </div>
           <div className="flex items-center gap-[8px]">
-            <span className="w-[10px] h-[10px] rounded-full bg-brand-success animate-ping" />
+            <span className="w-[8px] h-[8px] rounded-full bg-brand-success animate-pulse" />
             <span className="font-mono text-[12px] uppercase tracking-widest text-brand-success font-semibold">
               ACTIVE EXPERIMENTS
             </span>
@@ -34,7 +37,7 @@ export const AISearchLabSection: React.FC = () => {
         {/* Visual Distinction Banner: RESEARCH vs LAB */}
         <div className="bg-brand-surface/40 border border-brand-border-subtle p-[16px] sm:p-[20px] rounded-md mb-[32px] flex flex-col sm:flex-row sm:items-center justify-between gap-[12px] text-[13px] font-mono text-brand-text-muted">
           <div>
-            <span className="text-brand-accent font-semibold">DISTINCTION: </span>
+            <span className="text-brand-accent-text font-semibold">DISTINCTION: </span>
             <span>RESEARCH = What was learned · </span>
             <span className="text-brand-text-primary font-semibold">AI SEARCH LAB = What is currently being tested</span>
           </div>
@@ -105,7 +108,7 @@ export const AISearchLabSection: React.FC = () => {
         <div className="mt-[40px] text-center">
           <Link
             href="/ai-search-lab"
-            className="inline-flex items-center gap-[8px] font-mono text-[12px] uppercase tracking-widest text-brand-accent hover:text-brand-accent-hover font-semibold transition-colors focus-visible:outline-brand-accent"
+            className="inline-flex items-center gap-[8px] font-mono text-[12px] uppercase tracking-widest text-brand-accent-text hover:text-brand-accent-light font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent rounded-sm"
           >
             <span>Explore AI Search Lab Environment &amp; Protocols</span>
             <ArrowRight className="w-4 h-4" />

@@ -35,29 +35,29 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
     return () => mediaQuery.removeEventListener("change", handler);
   }, []);
 
-  // Desktop Nodes (percentage coordinates across 640x480 canvas viewBox)
+  // Desktop Nodes (coordinates across proportional 1000x420 SVG viewBox)
   const nodes: NodeData[] = [
     // Stage 1: User
-    { id: "user", label: "USER", sublabel: "Human Discovery Demand", category: "user", x: 10, y: 50, tier: 1 },
+    { id: "user", label: "USER", sublabel: "Human Discovery Demand", category: "user", x: 90, y: 210, tier: 1 },
 
     // Stage 2: Intent
-    { id: "intent", label: "USER INTENT", sublabel: "Semantic Vector", category: "intent", x: 26, y: 50, tier: 2 },
+    { id: "intent", label: "USER INTENT", sublabel: "Semantic Vector", category: "intent", x: 250, y: 210, tier: 2 },
 
     // Stage 3: Content / Entities / Authority
-    { id: "entities", label: "ENTITIES", sublabel: "Knowledge Graph Node", category: "knowledge", x: 42, y: 24, tier: 3 },
-    { id: "authority", label: "AUTHORITY", sublabel: "Citation Trust Signal", category: "knowledge", x: 42, y: 50, tier: 3 },
-    { id: "content", label: "CONTENT", sublabel: "Structured Schema", category: "knowledge", x: 42, y: 76, tier: 3 },
+    { id: "entities", label: "ENTITIES", sublabel: "Knowledge Graph Node", category: "knowledge", x: 430, y: 100, tier: 3 },
+    { id: "authority", label: "AUTHORITY", sublabel: "Citation Trust Signal", category: "knowledge", x: 430, y: 210, tier: 3 },
+    { id: "content", label: "CONTENT", sublabel: "Structured Schema", category: "knowledge", x: 430, y: 320, tier: 3 },
 
     // Stage 4: Search Systems (Exactly the SIX validated systems)
-    { id: "sys-google", label: "Google AI Overview", category: "engine", x: 70, y: 14, tier: 4 },
-    { id: "sys-chatgpt", label: "ChatGPT", category: "engine", x: 70, y: 28, tier: 4 },
-    { id: "sys-perplexity", label: "Perplexity", category: "engine", x: 70, y: 42, tier: 4 },
-    { id: "sys-claude", label: "Claude", category: "engine", x: 70, y: 58, tier: 4 },
-    { id: "sys-gemini", label: "Gemini", category: "engine", x: 70, y: 72, tier: 4 },
-    { id: "sys-copilot", label: "Microsoft Copilot", category: "engine", x: 70, y: 86, tier: 4 },
+    { id: "sys-google", label: "Google AI Overview", category: "engine", x: 700, y: 58, tier: 4 },
+    { id: "sys-chatgpt", label: "ChatGPT", category: "engine", x: 700, y: 118, tier: 4 },
+    { id: "sys-perplexity", label: "Perplexity", category: "engine", x: 700, y: 178, tier: 4 },
+    { id: "sys-claude", label: "Claude", category: "engine", x: 700, y: 242, tier: 4 },
+    { id: "sys-gemini", label: "Gemini", category: "engine", x: 700, y: 302, tier: 4 },
+    { id: "sys-copilot", label: "Microsoft Copilot", category: "engine", x: 700, y: 362, tier: 4 },
 
     // Stage 5: Answers
-    { id: "answers", label: "ANSWERS", sublabel: "Generative Recommendation", category: "answer", x: 92, y: 50, tier: 5 },
+    { id: "answers", label: "ANSWERS", sublabel: "Generative Recommendation", category: "answer", x: 910, y: 210, tier: 5 },
   ];
 
   // Graph Edges
@@ -116,10 +116,10 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
     const node = nodes.find((n) => n.id === id);
     if (!node) return { x: 0, y: 0 };
 
-    // Subtle pointer parallax displacement (max 1.5% offset)
+    // Subtle pointer parallax displacement scaled to 1000x420 SVG space
     if (!prefersReducedMotion && activeNode === null) {
-      const offsetX = (mousePos.x - 50) * 0.02 * (node.tier - 3);
-      const offsetY = (mousePos.y - 50) * 0.02 * (node.tier - 3);
+      const offsetX = (mousePos.x - 50) * 0.16 * (node.tier - 3);
+      const offsetY = (mousePos.y - 50) * 0.08 * (node.tier - 3);
       return { x: node.x + offsetX, y: node.y + offsetY };
     }
 
@@ -155,23 +155,30 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
       </div>
 
       {/* Desktop & Tablet SVG Graph View */}
-      <div className="hidden sm:block relative w-full aspect-[16/10] max-h-[460px]">
+      <div className="hidden sm:block relative w-full aspect-[1000/420] max-h-[480px]">
         <svg
-          viewBox="0 0 100 100"
-          preserveAspectRatio="none"
+          viewBox="0 0 1000 420"
+          preserveAspectRatio="xMidYMid meet"
           className="w-full h-full overflow-visible"
         >
           <defs>
-            {/* Subtle Gradient for Active Edge Highlighting */}
-            <linearGradient id="edgeActiveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#2563EB" stopOpacity="0.8" />
+            {/* User-space gradient so horizontal, vertical, and diagonal edges all render cleanly */}
+            <linearGradient
+              id="edgeActiveGrad"
+              gradientUnits="userSpaceOnUse"
+              x1="0"
+              y1="0"
+              x2="1000"
+              y2="0"
+            >
+              <stop offset="0%" stopColor="#2563EB" stopOpacity="0.85" />
               <stop offset="50%" stopColor="#3B82F6" stopOpacity="1" />
-              <stop offset="100%" stopColor="#2563EB" stopOpacity="0.8" />
+              <stop offset="100%" stopColor="#2563EB" stopOpacity="0.85" />
             </linearGradient>
 
             {/* Subtle Node Aura Filter */}
-            <filter id="nodeGlow" x="-20%" y="-20%" width="140%" height="140%">
-              <feGaussianBlur stdDeviation="0.8" result="blur" />
+            <filter id="nodeGlow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="3" result="blur" />
               <feComposite in="SourceGraphic" in2="blur" operator="over" />
             </filter>
           </defs>
@@ -190,8 +197,8 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
                 x2={end.x}
                 y2={end.y}
                 stroke={active ? "url(#edgeActiveGrad)" : "#1E293B"}
-                strokeWidth={active ? "0.6" : "0.3"}
-                strokeDasharray={edge.from.startsWith("sys-") && edge.to.startsWith("sys-") ? "1 1" : undefined}
+                strokeWidth={active ? 2.4 : 1.3}
+                strokeDasharray={edge.from.startsWith("sys-") && edge.to.startsWith("sys-") ? "4 4" : undefined}
                 className="transition-all duration-300"
               />
             );
@@ -236,7 +243,7 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
                 <circle
                   cx={pos.x}
                   cy={pos.y}
-                  r={isPrimary ? 3.5 : isEngine ? 2.2 : 2.8}
+                  r={isPrimary ? 16 : isEngine ? 10 : 13}
                   fill="transparent"
                   stroke={
                     isActive
@@ -247,7 +254,7 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
                       ? "#172033"
                       : "#1E293B"
                   }
-                  strokeWidth={isActive ? "0.6" : "0.35"}
+                  strokeWidth={isActive ? 2.4 : 1.5}
                   className="transition-all duration-200"
                 />
 
@@ -255,7 +262,7 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
                 <circle
                   cx={pos.x}
                   cy={pos.y}
-                  r={isPrimary ? 1.4 : isEngine ? 0.9 : 1.1}
+                  r={isPrimary ? 6 : isEngine ? 4 : 5}
                   fill={
                     isActive
                       ? "#F8FAFC"
@@ -272,7 +279,7 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
                 {/* Technical Node Text Label */}
                 <text
                   x={pos.x}
-                  y={pos.y - (isPrimary ? 4.5 : 3.5)}
+                  y={pos.y - (isPrimary ? 24 : isEngine ? 17 : 20)}
                   textAnchor="middle"
                   fill={
                     isActive
@@ -283,7 +290,7 @@ export const AISearchUniverseGraph: React.FC<{ className?: string }> = ({
                       ? "#94A3B8"
                       : "#CBD5E1"
                   }
-                  fontSize={isPrimary ? "2.6" : isEngine ? "2.2" : "2.4"}
+                  fontSize={isPrimary ? 12 : isEngine ? 11 : 11.5}
                   fontFamily="var(--font-jetbrains-mono), monospace"
                   fontWeight={isActive || isPrimary ? "600" : "400"}
                   className="transition-colors duration-200 pointer-events-none select-none"
